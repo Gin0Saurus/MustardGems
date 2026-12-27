@@ -1,0 +1,6 @@
+.env
+config.json
+config.tmp
+__pycache__/
+.venv/
+data.db*
